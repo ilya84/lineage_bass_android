@@ -18,7 +18,8 @@
   <default revision="refs/heads/lineage-23.2"
            remote="github"
            sync-c="true"
-           sync-j="4" />
+           sync-j="4"
+           sync-tags="false" />
 
   <contactinfo bugurl="go/repo-bug" />
 

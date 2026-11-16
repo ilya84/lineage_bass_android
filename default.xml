@@ -3,7 +3,8 @@
 
   <remote  name="github"
            fetch="https://github.com"
-           review="review.lineageos.org" />
+           review="review.lineageos.org"
+           sync-tags="false" />
 
   <remote  name="private"
            fetch="ssh://git@github.com" />
@@ -11,7 +12,8 @@
   <remote  name="aosp"
            fetch="https://android.googlesource.com"
            review="android-review.googlesource.com"
-           revision="refs/tags/android-16.0.0_r4" />
+           revision="refs/tags/android-16.0.0_r4"
+           sync-tags="false" />
 
   <default revision="refs/heads/lineage-23.2"
            remote="github"
